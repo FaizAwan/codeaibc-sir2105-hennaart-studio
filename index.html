@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HennaArt Studio — Henna &amp; Beauty, Sharjah</title>
+<meta name="description" content="Luxury henna studio in Sharjah. Arabic, Indian, bridal and minimal henna designs — book your style, hands, date and time online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#top">HENNA<em>art</em><span class="brand-ar" lang="ar">حناء</span></a>
+  <nav id="nav-links" aria-label="Main">
+    <a href="#book">Book</a><a href="#designs">Designs</a><a href="#packages">Packages</a><a href="#studio">Studio</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="cart-btn" aria-label="Open packages bag">Bag <span id="cart-badge">0</span></button>
+    <button id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <section class="hero" id="hero">
+    <img class="hero-img" id="hero-img" src="assets/hero.jpg" alt="Bridal henna covering both hands, gold bangles at the wrists">
+    <div class="hero-shade" id="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <p class="eyebrow"><span lang="ar" class="ar">نقش الحناء</span> · Sharjah · Henna &amp; Beauty Studio</p>
+      <h1>STAINED<br>IN <em>story.</em></h1>
+      <p class="hero-sub">Arabic vines, Indian lacework, full bridal artistry — drawn freehand in natural henna, in the heart of Sharjah.</p>
+      <div class="hero-btns">
+        <a href="#book" class="btn gold">Book your design</a>
+        <a href="#designs" class="btn ghost">See the gallery</a>
+      </div>
+    </div>
+    <div class="hero-meta" id="hero-meta"><span>Open daily</span><span>10:00 – 22:00</span><span>Al Majaz, Sharjah</span></div>
+  </section>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Bridal henna</span><i>◆</i><span lang="ar" class="ar">حناء العروس</span><i>◆</i><span>Natural stain</span><i>◆</i><span>Arabic · Indian · Minimal</span><i>◆</i><span>Home visits in Sharjah</span><i>◆</i>
+  <span>Bridal henna</span><i>◆</i><span lang="ar" class="ar">حناء العروس</span><i>◆</i><span>Natural stain</span><i>◆</i><span>Arabic · Indian · Minimal</span><i>◆</i><span>Home visits in Sharjah</span><i>◆</i>
+</div></div>
+
+<section class="book" id="book">
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span lang="ar" class="ar">احجزي موعدك</span> · Henna Booking</p>
+    <h2>CHOOSE YOUR <em>design.</em></h2>
+    <p>Pick a style, one hand or both, then a date and time. Your price and summary update as you choose. <span class="demo-tag">Demo prices in AED</span></p>
+  </div>
+  <div class="book-grid">
+    <div class="book-left">
+      <h3 class="step-title"><span>01</span> Style</h3>
+      <div class="style-grid" id="style-grid" role="group" aria-label="Henna style"></div>
+      <h3 class="step-title"><span>02</span> Hands</h3>
+      <div class="seg" id="hands-seg" role="group" aria-label="Number of hands">
+        <button type="button" data-hands="1">One hand</button>
+        <button type="button" data-hands="2" class="active">Both hands</button>
+      </div>
+      <h3 class="step-title"><span>03</span> Date &amp; time</h3>
+      <label class="date-label" for="date-input">Appointment date</label>
+      <input type="date" id="date-input">
+      <div class="time-grid" id="time-grid" role="group" aria-label="Appointment time"></div>
+      <label class="date-label" for="name-input">Your name <span class="optional">(optional)</span></label>
+      <input type="text" id="name-input" placeholder="e.g. Fatima" autocomplete="name">
+    </div>
+    <aside class="summary" aria-live="polite">
+      <img id="sum-img" src="assets/arabic1.jpg" alt="Selected henna style preview">
+      <div class="summary-body">
+        <p class="eyebrow light">Your booking</p>
+        <h3 id="sum-style">Arabic</h3>
+        <dl>
+          <div><dt>Hands</dt><dd id="sum-hands">Both hands</dd></div>
+          <div><dt>Date</dt><dd id="sum-date">Not chosen yet</dd></div>
+          <div><dt>Time</dt><dd id="sum-time">Not chosen yet</dd></div>
+          <div><dt>Studio time</dt><dd id="sum-duration">About 1 hr 30 min</dd></div>
+        </dl>
+        <div class="sum-total"><span>Total</span><strong id="sum-price">AED 240</strong></div>
+        <p id="helper">Choose a date and time to complete your booking.</p>
+        <button id="wa-book" class="btn gold full" disabled>Send booking on WhatsApp</button>
+        <p class="fine">Sending opens WhatsApp with your booking details. The studio will confirm your appointment — nothing is charged online.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="designs" id="designs">
+  <div class="sec-head row reveal">
+    <div>
+      <p class="eyebrow"><span lang="ar" class="ar">معرض النقوش</span> · Design Gallery</p>
+      <h2>RECENT <em>hands.</em></h2>
+    </div>
+    <div class="rail-btns">
+      <button id="rail-prev" aria-label="Previous designs">←</button>
+      <button id="rail-next" aria-label="Next designs">→</button>
+    </div>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter designs">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="arabic">Arabic</button>
+    <button class="chip" data-filter="indian">Indian</button>
+    <button class="chip" data-filter="bridal">Bridal</button>
+    <button class="chip" data-filter="minimal">Minimal</button>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="rail-hint">Drag, or use the arrows · “Book this style” loads it into the booking above</p>
+</section>
+
+<section class="packages" id="packages">
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span lang="ar" class="ar">باقات خاصة</span> · Packages</p>
+    <h2>FOR THE <em>occasion.</em></h2>
+    <p>Add a package to your bag and send it with one tap. <span class="demo-tag">Demo prices in AED</span></p>
+  </div>
+  <div class="pack-grid" id="pack-grid"></div>
+</section>
+
+<section class="studio" id="studio">
+  <div class="studio-img reveal"><img src="assets/artist.jpg" alt="Henna artist drawing a floral design on a client's palm" loading="lazy"></div>
+  <div class="studio-text reveal">
+    <p class="eyebrow"><span lang="ar" class="ar">الاستوديو</span> · The Studio</p>
+    <h2>ONE CONE.<br><em>Ten thousand lines.</em></h2>
+    <p>HennaArt Studio began with a single cone and a Sharjah courtyard full of cousins before Eid. Twelve years on, the rule has not changed: fresh, natural henna mixed in-house, drawn freehand, never from a stencil.</p>
+    <p>Every design is sketched to your hand — the curve of a wrist, the length of a finger — so the stain deepens evenly and fades like it was always part of you.</p>
+    <div class="stats">
+      <div><strong>12</strong><span>years in Sharjah</span></div>
+      <div><strong>4</strong><span>signature styles</span></div>
+      <div><strong>100%</strong><span>natural henna</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <figure class="reveal"><img src="assets/story.jpg" alt="Artist applying henna to both hands" loading="lazy"><figcaption>The sitting</figcaption></figure>
+  <figure class="reveal"><img src="assets/detail.jpg" alt="Bold floral henna across both palms" loading="lazy"><figcaption>Bold vine work</figcaption></figure>
+  <figure class="reveal"><img src="assets/bridal2.jpg" alt="Dense bridal henna on both hands" loading="lazy"><figcaption>Bridal density</figcaption></figure>
+</section>
+
+<section class="ritual">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Aftercare</p>
+    <h2>KEEP THE <em>stain.</em></h2>
+  </div>
+  <div class="ritual-grid">
+    <article class="reveal"><span>01</span><h3>Let it dry</h3><p>Keep the paste on for at least 4–6 hours. Overnight is best for bridal work.</p></article>
+    <article class="reveal"><span>02</span><h3>No water first</h3><p>Scrape the paste off dry, then avoid water and soap on the design for 12 hours.</p></article>
+    <article class="reveal"><span>03</span><h3>Feed the colour</h3><p>A little coconut or olive oil keeps the stain deep. Colour peaks at 48 hours.</p></article>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-top">
+    <p class="foot-brand">HENNA<em>art</em></p>
+    <p class="foot-ar" lang="ar">جمال يبقى على يديك</p>
+  </div>
+  <div class="foot-grid">
+    <div><h4>Visit</h4><p>Al Majaz Waterfront area<br>Sharjah, UAE<br>Open daily 10:00 – 22:00</p></div>
+    <div><h4>Book</h4><p><a href="#book">Henna booking</a><br><a href="#designs">Design gallery</a><br><a href="#packages">Packages</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br><a href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp booking</a></p></div>
+    <div><h4>Note</h4><p>Demo website — prices shown in AED are sample prices. The studio confirms every appointment personally.</p></div>
+  </div>
+  <p class="foot-base">© 2026 HennaArt Studio, Sharjah · Natural henna, drawn freehand.</p>
+</footer>
+
+<div class="drawer-shade" id="drawer-shade"></div>
+<aside class="drawer" id="drawer" aria-label="Packages bag">
+  <div class="drawer-head">
+    <h3>Your bag <span lang="ar" class="ar">حقيبتك</span></h3>
+    <button id="drawer-close" aria-label="Close bag">✕</button>
+  </div>
+  <div id="cart-items"></div>
+  <p id="cart-empty">Your bag is empty. Add a package and it will appear here.</p>
+  <div class="drawer-foot">
+    <div class="sum-total"><span>Total</span><strong id="cart-total">AED 0</strong></div>
+    <button id="cart-wa" class="btn gold full" disabled>Send order on WhatsApp</button>
+    <p class="fine">Demo prices in AED. The studio confirms availability before anything is charged.</p>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
